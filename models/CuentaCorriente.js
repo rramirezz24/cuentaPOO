@@ -47,7 +47,7 @@ class CuentaCorriente extends Cuenta {
     
     calcularIntereses() {
         if (this.consultarSaldo() < 0) {
-            const intereses = Math.abs(this.consultarSaldo()) * 0.05; // Ejemplo de cálculo de intereses
+            const intereses = Math.abs(this.consultarSaldo()) * 0.05; 
             this.saldo -= intereses;
         }
     }
@@ -57,6 +57,6 @@ class CuentaCorriente extends Cuenta {
             throw new Error("Saldo insuficiente para emitir cheque");
         }
         this.saldo -= monto;
-        // Lógica para emitir el cheque al beneficiario
     }
 }
+    
